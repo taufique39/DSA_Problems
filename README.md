@@ -64,6 +64,7 @@
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/taufique39/DSA_Problems/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/taufique39/DSA_Problems/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/taufique39/DSA_Problems/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [1357-apply-discount-every-n-orders](https://github.com/taufique39/DSA_Problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/taufique39/DSA_Problems/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/taufique39/DSA_Problems/tree/master/1572-matrix-diagonal-sum) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/taufique39/DSA_Problems/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -88,6 +89,7 @@
 | [0575-distribute-candies](https://github.com/taufique39/DSA_Problems/tree/master/0575-distribute-candies) |
 | [0859-buddy-strings](https://github.com/taufique39/DSA_Problems/tree/master/0859-buddy-strings) |
 | [1122-relative-sort-array](https://github.com/taufique39/DSA_Problems/tree/master/1122-relative-sort-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/taufique39/DSA_Problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/taufique39/DSA_Problems/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 ## Two Pointers
 |  |
@@ -428,6 +430,7 @@
 | [0641-design-circular-deque](https://github.com/taufique39/DSA_Problems/tree/master/0641-design-circular-deque) |
 | [0901-online-stock-span](https://github.com/taufique39/DSA_Problems/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/taufique39/DSA_Problems/tree/master/0933-number-of-recent-calls) |
+| [1357-apply-discount-every-n-orders](https://github.com/taufique39/DSA_Problems/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
 |  |
 | ------- |
