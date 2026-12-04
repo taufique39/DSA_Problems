@@ -131,6 +131,7 @@
 | [0922-sort-array-by-parity-ii](https://github.com/taufique39/DSA_Problems/tree/master/0922-sort-array-by-parity-ii) |
 | [0925-long-pressed-name](https://github.com/taufique39/DSA_Problems/tree/master/0925-long-pressed-name) |
 | [0977-squares-of-a-sorted-array](https://github.com/taufique39/DSA_Problems/tree/master/0977-squares-of-a-sorted-array) |
+| [3884-first-matching-character-from-both-ends](https://github.com/taufique39/DSA_Problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Matrix
 |  |
 | ------- |
@@ -214,6 +215,7 @@
 | [1544-make-the-string-great](https://github.com/taufique39/DSA_Problems/tree/master/1544-make-the-string-great) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/taufique39/DSA_Problems/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2785-sort-vowels-in-a-string](https://github.com/taufique39/DSA_Problems/tree/master/2785-sort-vowels-in-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/taufique39/DSA_Problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Queue
 |  |
 | ------- |
