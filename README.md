@@ -160,6 +160,7 @@
 | [0844-backspace-string-compare](https://github.com/taufique39/DSA_Problems/tree/master/0844-backspace-string-compare) |
 | [0867-transpose-matrix](https://github.com/taufique39/DSA_Problems/tree/master/0867-transpose-matrix) |
 | [1260-shift-2d-grid](https://github.com/taufique39/DSA_Problems/tree/master/1260-shift-2d-grid) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/taufique39/DSA_Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Binary Search
 |  |
 | ------- |
@@ -215,6 +216,7 @@
 | [1544-make-the-string-great](https://github.com/taufique39/DSA_Problems/tree/master/1544-make-the-string-great) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/taufique39/DSA_Problems/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2785-sort-vowels-in-a-string](https://github.com/taufique39/DSA_Problems/tree/master/2785-sort-vowels-in-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/taufique39/DSA_Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/taufique39/DSA_Problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Queue
 |  |
@@ -295,6 +297,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/taufique39/DSA_Problems/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/taufique39/DSA_Problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/taufique39/DSA_Problems/tree/master/1544-make-the-string-great) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/taufique39/DSA_Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
 |  |
 | ------- |
