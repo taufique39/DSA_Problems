@@ -69,6 +69,7 @@
 | [1357-apply-discount-every-n-orders](https://github.com/taufique39/DSA_Problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/taufique39/DSA_Problems/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/taufique39/DSA_Problems/tree/master/1572-matrix-diagonal-sum) |
+| [2295-replace-elements-in-an-array](https://github.com/taufique39/DSA_Problems/tree/master/2295-replace-elements-in-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/taufique39/DSA_Problems/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/taufique39/DSA_Problems/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3875-construct-uniform-parity-array-i](https://github.com/taufique39/DSA_Problems/tree/master/3875-construct-uniform-parity-array-i) |
@@ -94,6 +95,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/taufique39/DSA_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/taufique39/DSA_Problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/taufique39/DSA_Problems/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
+| [2295-replace-elements-in-an-array](https://github.com/taufique39/DSA_Problems/tree/master/2295-replace-elements-in-an-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -160,6 +162,7 @@
 | [0844-backspace-string-compare](https://github.com/taufique39/DSA_Problems/tree/master/0844-backspace-string-compare) |
 | [0867-transpose-matrix](https://github.com/taufique39/DSA_Problems/tree/master/0867-transpose-matrix) |
 | [1260-shift-2d-grid](https://github.com/taufique39/DSA_Problems/tree/master/1260-shift-2d-grid) |
+| [2295-replace-elements-in-an-array](https://github.com/taufique39/DSA_Problems/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/taufique39/DSA_Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Binary Search
 |  |
