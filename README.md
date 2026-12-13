@@ -217,6 +217,7 @@
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/taufique39/DSA_Problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1202-smallest-string-with-swaps](https://github.com/taufique39/DSA_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1544-make-the-string-great](https://github.com/taufique39/DSA_Problems/tree/master/1544-make-the-string-great) |
+| [1844-replace-all-digits-with-characters](https://github.com/taufique39/DSA_Problems/tree/master/1844-replace-all-digits-with-characters) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/taufique39/DSA_Problems/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2785-sort-vowels-in-a-string](https://github.com/taufique39/DSA_Problems/tree/master/2785-sort-vowels-in-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/taufique39/DSA_Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
