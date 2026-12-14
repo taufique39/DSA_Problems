@@ -33,6 +33,7 @@
 | [0189-rotate-array](https://github.com/taufique39/DSA_Problems/tree/master/0189-rotate-array) |
 | [0239-sliding-window-maximum](https://github.com/taufique39/DSA_Problems/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/taufique39/DSA_Problems/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/taufique39/DSA_Problems/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/taufique39/DSA_Problems/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/taufique39/DSA_Problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/taufique39/DSA_Problems/tree/master/0485-max-consecutive-ones) |
@@ -118,6 +119,7 @@
 | [0189-rotate-array](https://github.com/taufique39/DSA_Problems/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/taufique39/DSA_Problems/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/taufique39/DSA_Problems/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/taufique39/DSA_Problems/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/taufique39/DSA_Problems/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/taufique39/DSA_Problems/tree/master/0349-intersection-of-two-arrays) |
 | [0443-string-compression](https://github.com/taufique39/DSA_Problems/tree/master/0443-string-compression) |
@@ -175,6 +177,7 @@
 | [0162-find-peak-element](https://github.com/taufique39/DSA_Problems/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/taufique39/DSA_Problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0278-first-bad-version](https://github.com/taufique39/DSA_Problems/tree/master/0278-first-bad-version) |
+| [0287-find-the-duplicate-number](https://github.com/taufique39/DSA_Problems/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/taufique39/DSA_Problems/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/taufique39/DSA_Problems/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/taufique39/DSA_Problems/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -242,6 +245,7 @@
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/taufique39/DSA_Problems/tree/master/0231-power-of-two) |
+| [0287-find-the-duplicate-number](https://github.com/taufique39/DSA_Problems/tree/master/0287-find-the-duplicate-number) |
 | [0832-flipping-an-image](https://github.com/taufique39/DSA_Problems/tree/master/0832-flipping-an-image) |
 ## Math
 |  |
@@ -487,6 +491,7 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/taufique39/DSA_Problems/tree/master/0141-linked-list-cycle) |
+| [0287-find-the-duplicate-number](https://github.com/taufique39/DSA_Problems/tree/master/0287-find-the-duplicate-number) |
 ## Number Theory
 |  |
 | ------- |
@@ -500,4 +505,8 @@
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/taufique39/DSA_Problems/tree/master/1202-smallest-string-with-swaps) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/taufique39/DSA_Problems/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
