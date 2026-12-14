@@ -20,6 +20,6 @@ class Solution {
             }
         }
 
-        return high;
+        return low;
     }
 }
