@@ -32,6 +32,7 @@
 | [0169-majority-element](https://github.com/taufique39/DSA_Problems/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/taufique39/DSA_Problems/tree/master/0189-rotate-array) |
 | [0239-sliding-window-maximum](https://github.com/taufique39/DSA_Problems/tree/master/0239-sliding-window-maximum) |
+| [0268-missing-number](https://github.com/taufique39/DSA_Problems/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/taufique39/DSA_Problems/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/taufique39/DSA_Problems/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/taufique39/DSA_Problems/tree/master/0349-intersection-of-two-arrays) |
@@ -85,6 +86,7 @@
 | [0169-majority-element](https://github.com/taufique39/DSA_Problems/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/taufique39/DSA_Problems/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/taufique39/DSA_Problems/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/taufique39/DSA_Problems/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/taufique39/DSA_Problems/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/taufique39/DSA_Problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/taufique39/DSA_Problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -176,6 +178,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/taufique39/DSA_Problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/taufique39/DSA_Problems/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/taufique39/DSA_Problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/taufique39/DSA_Problems/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/taufique39/DSA_Problems/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/taufique39/DSA_Problems/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/taufique39/DSA_Problems/tree/master/0349-intersection-of-two-arrays) |
@@ -245,6 +248,7 @@
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/taufique39/DSA_Problems/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/taufique39/DSA_Problems/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/taufique39/DSA_Problems/tree/master/0287-find-the-duplicate-number) |
 | [0832-flipping-an-image](https://github.com/taufique39/DSA_Problems/tree/master/0832-flipping-an-image) |
 ## Math
@@ -255,6 +259,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/taufique39/DSA_Problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/taufique39/DSA_Problems/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/taufique39/DSA_Problems/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/taufique39/DSA_Problems/tree/master/0268-missing-number) |
 | [0836-rectangle-overlap](https://github.com/taufique39/DSA_Problems/tree/master/0836-rectangle-overlap) |
 | [0883-projection-area-of-3d-shapes](https://github.com/taufique39/DSA_Problems/tree/master/0883-projection-area-of-3d-shapes) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/taufique39/DSA_Problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -271,6 +276,7 @@
 | [0088-merge-sorted-array](https://github.com/taufique39/DSA_Problems/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/taufique39/DSA_Problems/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/taufique39/DSA_Problems/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/taufique39/DSA_Problems/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/taufique39/DSA_Problems/tree/master/0349-intersection-of-two-arrays) |
 | [0905-sort-array-by-parity](https://github.com/taufique39/DSA_Problems/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/taufique39/DSA_Problems/tree/master/0922-sort-array-by-parity-ii) |
