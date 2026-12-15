@@ -182,6 +182,7 @@
 | [0278-first-bad-version](https://github.com/taufique39/DSA_Problems/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/taufique39/DSA_Problems/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/taufique39/DSA_Problems/tree/master/0349-intersection-of-two-arrays) |
+| [0374-guess-number-higher-or-lower](https://github.com/taufique39/DSA_Problems/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/taufique39/DSA_Problems/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/taufique39/DSA_Problems/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/taufique39/DSA_Problems/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -437,6 +438,7 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/taufique39/DSA_Problems/tree/master/0278-first-bad-version) |
+| [0374-guess-number-higher-or-lower](https://github.com/taufique39/DSA_Problems/tree/master/0374-guess-number-higher-or-lower) |
 ## Ternary Search
 |  |
 | ------- |
