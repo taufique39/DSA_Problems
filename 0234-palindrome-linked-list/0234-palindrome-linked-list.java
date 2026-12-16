@@ -8,28 +8,52 @@
  *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
  * }
  */
-class Solution {
-    public boolean isPalindrome(ListNode head) {
+// class Solution {
+//     public boolean isPalindrome(ListNode head) {
+//         List<Integer> arr = new ArrayList<>();
+//         ListNode temp = head;
+
+//         // Store linked list values in ArrayList
+//         while (temp != null) {
+//             arr.add(temp.val);
+//             temp = temp.next;
+//         }
+
+//         // Check palindrome using two pointers
+//         int i = 0;
+//         int j = arr.size() - 1;
+//         while (i < j) {
+//             if (!arr.get(i).equals(arr.get(j))) {
+//                 return false;
+//             }
+//             i++;
+//             j--;
+//         }
+
+//         return true;
+//     }
+// }
+
+
+class Solution{
+    public boolean isPalindrome(ListNode head){
         List<Integer> arr = new ArrayList<>();
         ListNode temp = head;
 
-        // Store linked list values in ArrayList
-        while (temp != null) {
+        while(temp != null){
             arr.add(temp.val);
             temp = temp.next;
         }
 
-        // Check palindrome using two pointers
         int i = 0;
-        int j = arr.size() - 1;
-        while (i < j) {
-            if (!arr.get(i).equals(arr.get(j))) {
+        int j = arr.size()-1;
+        while(i<j){
+            if(!arr.get(i).equals(arr.get(j))){
                 return false;
             }
             i++;
             j--;
         }
-
         return true;
     }
-}             
+}
