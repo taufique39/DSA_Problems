@@ -71,6 +71,7 @@
 | [1357-apply-discount-every-n-orders](https://github.com/taufique39/DSA_Problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/taufique39/DSA_Problems/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/taufique39/DSA_Problems/tree/master/1572-matrix-diagonal-sum) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/taufique39/DSA_Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/taufique39/DSA_Problems/tree/master/2295-replace-elements-in-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/taufique39/DSA_Problems/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/taufique39/DSA_Problems/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -137,6 +138,7 @@
 | [0922-sort-array-by-parity-ii](https://github.com/taufique39/DSA_Problems/tree/master/0922-sort-array-by-parity-ii) |
 | [0925-long-pressed-name](https://github.com/taufique39/DSA_Problems/tree/master/0925-long-pressed-name) |
 | [0977-squares-of-a-sorted-array](https://github.com/taufique39/DSA_Problems/tree/master/0977-squares-of-a-sorted-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/taufique39/DSA_Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/taufique39/DSA_Problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Matrix
 |  |
@@ -226,6 +228,7 @@
 | [1544-make-the-string-great](https://github.com/taufique39/DSA_Problems/tree/master/1544-make-the-string-great) |
 | [1844-replace-all-digits-with-characters](https://github.com/taufique39/DSA_Problems/tree/master/1844-replace-all-digits-with-characters) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/taufique39/DSA_Problems/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/taufique39/DSA_Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2785-sort-vowels-in-a-string](https://github.com/taufique39/DSA_Problems/tree/master/2785-sort-vowels-in-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/taufique39/DSA_Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/taufique39/DSA_Problems/tree/master/3884-first-matching-character-from-both-ends) |
