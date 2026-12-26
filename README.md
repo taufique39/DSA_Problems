@@ -75,6 +75,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/taufique39/DSA_Problems/tree/master/2295-replace-elements-in-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/taufique39/DSA_Problems/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/taufique39/DSA_Problems/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3842-toggle-light-bulbs](https://github.com/taufique39/DSA_Problems/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/taufique39/DSA_Problems/tree/master/3875-construct-uniform-parity-array-i) |
 ## Hash Table
 |  |
@@ -100,6 +101,7 @@
 | [1357-apply-discount-every-n-orders](https://github.com/taufique39/DSA_Problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/taufique39/DSA_Problems/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2295-replace-elements-in-an-array](https://github.com/taufique39/DSA_Problems/tree/master/2295-replace-elements-in-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/taufique39/DSA_Problems/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -170,6 +172,7 @@
 | [1260-shift-2d-grid](https://github.com/taufique39/DSA_Problems/tree/master/1260-shift-2d-grid) |
 | [2295-replace-elements-in-an-array](https://github.com/taufique39/DSA_Problems/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/taufique39/DSA_Problems/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/taufique39/DSA_Problems/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -290,6 +293,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/taufique39/DSA_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/taufique39/DSA_Problems/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [2785-sort-vowels-in-a-string](https://github.com/taufique39/DSA_Problems/tree/master/2785-sort-vowels-in-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/taufique39/DSA_Problems/tree/master/3842-toggle-light-bulbs) |
 ## Stack
 |  |
 | ------- |
